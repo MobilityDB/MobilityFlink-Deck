@@ -1,3 +1,8 @@
+> **This repository is archived.** Its code and history continue in
+> [MobilityDeck](https://github.com/MobilityDB/MobilityDeck), under
+> [`stream/`](https://github.com/MobilityDB/MobilityDeck/tree/main/stream). What follows is the
+> README as it stood here.
+
 # Real time visualization 
 
 ## Demo
